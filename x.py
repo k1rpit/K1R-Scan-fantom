@@ -74,7 +74,7 @@ def main() -> None:
         while True:
             random_ip = random_ip_def()
             found_ports,ip_location,baners =scan_nm()
-            print(f'{theme.GREEN}🎯ip:\t{random_ip} 🚀open ports:\t{found_ports} 🔥location:\t{ip_location}\n{theme.END} baners:\t{baners}')
+            print(f'{theme.GREEN}🎯ip:\t{random_ip} 🚀open ports:\t{found_ports} 🔥location:\t{ip_location}\n{theme.END} banners:\t{baners}')
             sleep(secrets.choice(delay))
     except KeyboardInterrupt:
         pass
