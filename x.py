@@ -43,7 +43,7 @@ def main() -> None:
             baners = {}
             for port in ports:
                 with socket.socket(socket.AF_INET,socket.SOCK_STREAM) as sock:
-                    sock.settimeout(2)
+                    sock.settimeout(1.93)
                     sock_req_conn = sock.connect_ex((random_ip,port))
 
                     if sock_req_conn == 0:
