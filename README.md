@@ -25,6 +25,7 @@
 - [x] v2.0: Переход на обычные ванильные сокеты / Migrated to pure vanilla sockets.
 - [x] v2.1: Сохранение логов в JSON / Saving logs to JSON.
 - [ ] v2.2 доповления config.json / add config.json
+- [ ] v2.3 переход на то чтобы для артов отдельный модуль / Separate module for ASCII art
 ---
 <details>
 <summary>About me/ обо мне: </summary>
