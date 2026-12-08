@@ -23,7 +23,8 @@
 
 ### 🗺 Roadmap
 - [x] v2.0: Переход на обычные ванильные сокеты / Migrated to pure vanilla sockets.
-- [ ] v2.1: Сохранение логов в JSON / Saving logs to JSON.
+- [x] v2.1: Сохранение логов в JSON / Saving logs to JSON.
+- [ ] v2.2 доповления config.json / add config.json
 ---
 <details>
 <summary>About me/ обо мне: </summary>
