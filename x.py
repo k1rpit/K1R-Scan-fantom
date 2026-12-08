@@ -2,11 +2,8 @@ import socket
 from time import sleep
 import secrets
 import ipapi
-import theme
-import ip_gen
+from modul import ip_gen,theme,data_save_json
 import datetime
-
-
 def main() -> None: 
     def start_now() -> None:
         print(f'''{theme.RED}
@@ -23,7 +20,7 @@ def main() -> None:
     ████▌░░░▀┬┼┼┼┼┼┼┼┬▀░░░▐████
     █████▄░░░└┴┴┴┴┴┴┴┘░░░▄█████                    
 
-    version->V2.0 GEN 2! | Author: K1RPIT
+    version->V2.1 GEN 2! | Author: K1RPIT
     GitHub: https://github.com/k1rpit/K1R-Scan-fantom
     -------------------------------------------------------------------------------------------------------   {theme.END}''')
                                                                     
@@ -33,6 +30,10 @@ def main() -> None:
         ip  = ip_gen.GeneratorIP()
         ip: str=ip.gen()[-1]
         return ip
+
+    def func_save(*,ip_data,ports_data,banners_data,location_data,date_data) -> None:
+        save = data_save_json.Save(ip=ip_data,ports=ports_data,banners=banners_data,place=location_data,date=date_data)
+        +save
 
 
     ports = [23,445,21,2222,80,2121,8443,443,3389,5900,53,25,5901]
@@ -72,8 +73,10 @@ def main() -> None:
     delay = [1,0.1,0.43,3,0.4,0.5,0,1.2,1.3,3.6]
     try:
         while True:
+            today = datetime.date.today()
             random_ip = random_ip_def()
             found_ports,ip_location,baners =scan_nm()
+            func_save(ip_data=random_ip,ports_data=found_ports,banners_data=baners,location_data=ip_location,date_data=today.isoformat())
             print(f'{theme.GREEN}🎯ip:\t{random_ip} 🚀open ports:\t{found_ports} 🔥location:\t{ip_location}\n{theme.END} banners:\t{baners}')
             sleep(secrets.choice(delay))
     except KeyboardInterrupt:
