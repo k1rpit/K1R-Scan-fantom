@@ -15,7 +15,7 @@
 >**`K1R-Scan-fantom` - Малошумный сканер портов на сырых сокетах и граббер баннеров со случайным выбором целей.
 >K1R-Scan-fantom - Тихий сканер портов, вдохновлённый `Masscan` и `ZMap`, пересобранный с нуля на чистых сокетах Python.
 >**`Проект написан для Kali и Linux.`
-
+v3
 ## Быстрый старт 
 
 1. Зайти в папку проекта
@@ -24,8 +24,10 @@
 ### 🗺 Roadmap
 - [x] v2.0: Переход на обычные ванильные сокеты / Migrated to pure vanilla sockets.
 - [x] v2.1: Сохранение логов в JSON / Saving logs to JSON.
-- [ ] v2.2 доповления config.json / add config.json
-- [ ] v2.3 переход на то чтобы для артов отдельный модуль / Separate module for ASCII art
+- [x] v3.0: Модульная архитектура и собственное ядро TCPCORE / Modular architecture & custom TCPCORE engine
+- [ ] v3.1 Переработка модуля сохранения данных (data_save_json) / Reworking the data saving module (data_save_json)
+- [ ] v3.2 расширение системы режимов /  expanded scan modes
+- [ ] v3.3 связки режимов / Chained scan modes
 ---
 <details>
 <summary>About me/ обо мне: </summary>
