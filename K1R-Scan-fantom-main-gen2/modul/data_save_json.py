@@ -19,7 +19,7 @@ class Save:
         json_data = json.dumps(self.json_data_raw)
 
         with open('saved-data/log.json', 'a') as file:
-            file.write(json_data)
+            file.write(json_data+ '\n')
 
 
 
