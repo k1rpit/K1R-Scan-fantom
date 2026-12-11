@@ -26,7 +26,7 @@ v3
 - [x] v2.1: Сохранение логов в JSON / Saving logs to JSON.
 - [x] v3.0: Модульная архитектура и собственное ядро TCPCORE / Modular architecture & custom TCPCORE engine
 - [x] v3.1: Исправление ошибок и мелкие доработки / Bug fixes & minor improvements
-- [ ] v3.2: Переработка модуля сохранения данных (data_save_json) / Reworking the data saving module (data_save_json)
+- [x] v3.2: Переработка модуля сохранения данных (data_save_json) / Reworking the data saving module (data_save_json)
 - [ ] v3.3: Переход на CLI-аргументы и комбинированные режимы / Migration to CLI arguments & combined scan modes
 ---
 
