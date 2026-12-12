@@ -3,7 +3,13 @@
 >**`K1R-Scan-fantom` — Low-noise raw socket port scanner & banner grabber with randomized target selection.
 >K1R-Scan-fantom - `Masscan` & `ZMap` inspired silent port scanner, rebuilt from the ground up on pure Python sockets.
 >**`Written for Kali & Linux.`
+---
+### 🎥 Demo / Пример работы
+<p align="center">
+  <img src="https://github.com/k1rpit/K1R-Scan-fantom/blob/main/PEEK.gif" alt="K1R-Scan-fantom demo" width="750">
+</p>
 
+---
 ## Quick Start 
 
 1. Enter the project directory
