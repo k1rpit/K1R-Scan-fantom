@@ -27,7 +27,9 @@ v3
 - [x] v3.0: Модульная архитектура и собственное ядро TCPCORE / Modular architecture & custom TCPCORE engine
 - [x] v3.1: Исправление ошибок и мелкие доработки / Bug fixes & minor improvements
 - [x] v3.2: Переработка модуля сохранения данных (data_save_json) / Reworking the data saving module (data_save_json)
-- [ ] v3.3: Переход на CLI-аргументы и комбинированные режимы / Migration to CLI arguments & combined scan modes
+- [x] v3.3: CLI-аргументы и 5 режимов сканирования, модуль версии и контактов (version.py), региональная сортировка октетов в IP-генераторе / CLI arguments & 5 scan modes, version & contacts module (version.py), regional octet sorting in IP generator
+- [] v3.4: Добавление новых CLI-флагов и расширение параметров запуска / Adding more CLI flags and expanding launch options
+
 ---
 
 
