@@ -1,5 +1,6 @@
 from random import choice
 from . import theme
+from . import version
 
 arts = [
 
@@ -24,7 +25,7 @@ class invit():
 {self.line*32}
 {self.art}
 {theme.PURPLE}
-version:\tV3.2 Gen 2! {theme.UNDERLINE}by k1rpit{theme.END}
+version:\tV{version.Version.VERSION} Gen 2! {theme.UNDERLINE}by k1rpit{theme.END}
 Repository:\thttps://github.com/k1rpit/K1R-Scan-fantom
 {theme.END}
 {theme.RED}
