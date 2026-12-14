@@ -18,27 +18,27 @@ class ScanTcpPorts():
 
 
     def __pos__(self) -> None:
-        self.ports_agr = [554,21,20,22,23,25,53,80,111,135,137,139,443,445,873,1443,2049,2375,3389,3306,5432,6443,5800,5900,5901,5902,5985,5986,6379,8080,8443,9200,10250]
-        return self.scan(self.ports_agr,0.7)
+        self.ports_agr = [20,21,22,23,25,53,80,111,135,139,443,445,873,1433,2049,2375,3389,3306,5432,6443,5800,5900,5901,5902,5985,5986,6379,8080,8443,9200,10250]
+        return self.scan(self.ports_agr,0.5)
         
        
 
     def __invert__(self) -> None:
         self.ports_alt = [8000, 8008, 8888,4443, 9443, 10443,22222, 2022, 2200, 222,3390, 3388, 13389, 33890,5903,2121, 21212, 2021, 990,9050,10808,3307, 33060]
-        return self.scan(self.ports_alt,2)
+        return self.scan(self.ports_alt,0.6)
 
     def __neg__(self) -> None:
-        self.ports_st = [80,3389,2222,443,22]
-        return self.scan(self.ports_st,3.5)
+        self.ports_st = [80,3389,2222,443,22,8080]
+        return self.scan(self.ports_st,1)
 
     def __call__(self) -> None:
-        self.ports_base = [80,3389,21,2222,445,5900,25,23,443,22,554]
-        return self.scan(self.ports_base,1.5)
+        self.ports_base = [80,3389,21,2222,445,5900,25,23,443,22]
+        return self.scan(self.ports_base,0.6)
 
 
     def __abs__(self) -> None:
-        self.ports = list(range(65535))
-        return self.scan(self.ports,0.3)
+        self.ports = list(range(1,65536))
+        return self.scan(self.ports,0.4)
 
     def __str__(self) -> str:
         return f'DATA SOCK:\nopen ports:\t{self.open_ports}\tIP:{self.ip}'
@@ -88,7 +88,7 @@ class BannerTcp:
     def __call__(self):
         for port in self.ports:
             with socket.socket(socket.AF_INET,socket.SOCK_STREAM) as sock:
-                sock.settimeout(4.45)
+                sock.settimeout(1.25)
                 conn_ex = sock.connect_ex((self.ip,port))
                 if conn_ex == 0:
                     try:
@@ -101,5 +101,6 @@ class BannerTcp:
                         pass
 
         return self.banners
+
 
 
